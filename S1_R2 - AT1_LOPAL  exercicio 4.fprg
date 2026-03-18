@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="S1_R2 - AT1_LOPAL teste marcio"/>
+        <attribute name="authors" value="I1D46B"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-18 02:45:21 "/>
+        <attribute name="created" value="STFENDZCO0VDRlA1MDdEMTI2MzU5OTsyMDI2LTAzLTE4OyIwMTozNjozOCAiOzI0NDE="/>
+        <attribute name="edited" value="STFENDZCO0VDRlA1MDdEMTI2MzU5OTsyMDI2LTAzLTE4OyIwMjo0NToyMSAiOzY7MjU0Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Me informe a nota de suas duas provas! &quot;" newline="True"/>
+            <output expression="&quot;Nota da primeira prova. &quot;" newline="True"/>
+            <declare name="primeira" type="Real" array="False" size=""/>
+            <input variable="primeira"/>
+            <output expression="&quot;Me informe a nota da segunda prova. &quot;" newline="True"/>
+            <declare name="Segunda" type="Real" array="False" size=""/>
+            <input variable="Segunda"/>
+            <declare name="M&#233;dia" type="Real" array="False" size=""/>
+            <assign variable="M&#233;dia" expression="(primeira + segunda)/2"/>
+            <output expression="&quot;Sua m&#233;dia &#233;: &quot; &amp; M&#233;dia" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
